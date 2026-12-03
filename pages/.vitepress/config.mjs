@@ -9,7 +9,8 @@ export default {
   themeConfig: {
     nav: [
       { text: 'Getting Started', link: '/getting-started' },
-      { text: 'Configuration', link: '/configuration' }
+      { text: 'Configuration', link: '/configuration' },
+      { text: 'Changelog', link: '/Changelog' }
     ],
     sidebar: [
       { text: 'User guide', items: [
@@ -24,6 +25,6 @@ export default {
       pattern: 'https://github.com/sw-wordpress/sw-mailgate/edit/master/pages/:path',
       text: 'Edit this page on GitHub'
     },
-    footer: { message: 'Open source by Stefan Warnat. GPL-2.0-or-later.' }
+    footer: { message: 'Open source by Stefan Warnat – free to use, free to change, better together.' }
   }
 };

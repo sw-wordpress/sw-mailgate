@@ -11,5 +11,11 @@
   "devDependencies": {
     "c8": "^12.0.0",
     "playwright-core": "^1.65.1"
+  },
+  "overrides": {
+    "test-exclude@8.0.0": {
+      "glob": "14.0.7",
+      "minimatch": "^11.0.8"
+    }
   }
 }
