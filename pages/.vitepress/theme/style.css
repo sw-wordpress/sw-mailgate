@@ -1,0 +1,14 @@
+/* VitePress hides its footer on pages with a sidebar. */
+.Layout footer.VPFooter.has-sidebar {
+  display: block;
+}
+
+@media (min-width: 960px) {
+  .Layout footer.VPFooter.has-sidebar {
+    /* Match the fixed sidebar width so it cannot cover the footer. */
+    margin-left: max(
+      var(--vp-sidebar-width),
+      calc((100% - var(--vp-layout-max-width)) / 2 + var(--vp-sidebar-width))
+    );
+  }
+}

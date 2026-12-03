@@ -2,6 +2,7 @@
 
 - PHPStan Level 8 ohne Baseline (`composer stan`, `phpstan.neon.dist`) prüft `src/`, `templates/`, `sw-mailgate.php` und `uninstall.php`; Konstanten-Bootstrap und Stubs liegen in `tests/phpstan/`.
 - Verfasse Dokumentation möglichst knapp und ohne Wiederholungen, um Tokens zu sparen. Beschränke sie auf nötige Entscheidungen, Sicherheitsdetails und Testhinweise; verlinke vorhandene Dokumentation statt Inhalte zu duplizieren.
+- Aktualisiere bei jeder Änderung im selben Schritt `pages/Changelog.md` unter `Unreleased` in `Feature`, `Bugs` oder `Other topics`. Fasse zusammengehörige Einträge zusammen und trage die tatsächliche Version und das Datum erst beim Release ein.
 
 ## Tests und Coverage
 
