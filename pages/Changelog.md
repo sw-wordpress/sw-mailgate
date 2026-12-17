@@ -4,8 +4,12 @@
 
 ### Bugs
 
-- Made the documentation footer visible on pages with a sidebar.
+- Fixed documentation footer visibility on pages with a sidebar.
 
 ### Other topics
 
-- Updated the JavaScript coverage toolchain’s transitive dependencies to resolve the npm audit findings in issue #57.
+- Added a user guide with setup and configuration instructions.
+
+### Dependencies
+
+- Updated development and CI tooling; resolved npm audit findings in the JavaScript coverage toolchain.
